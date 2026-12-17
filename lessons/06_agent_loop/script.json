@@ -1,0 +1,31 @@
+{
+ "task": "What is 2**10, and then half of that?",
+ "turns": [
+  {
+   "expect": "2**10",
+   "tool_calls": [
+    {
+     "name": "calculator",
+     "arguments": {
+      "expression": "2**10"
+     }
+    }
+   ]
+  },
+  {
+   "expect": "1024",
+   "tool_calls": [
+    {
+     "name": "calculator",
+     "arguments": {
+      "expression": "1024/2"
+     }
+    }
+   ]
+  },
+  {
+   "expect": "512",
+   "content": "2**10 is 1024 and half of it is 512."
+  }
+ ]
+}

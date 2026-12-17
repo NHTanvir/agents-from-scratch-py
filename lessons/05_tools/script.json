@@ -1,0 +1,20 @@
+{
+ "task": "What is 12*(3+4)?",
+ "turns": [
+  {
+   "expect": "What is 12",
+   "tool_calls": [
+    {
+     "name": "calculator",
+     "arguments": {
+      "expression": "12*(3+4)"
+     }
+    }
+   ]
+  },
+  {
+   "expect": "84",
+   "content": "12 times 7 is 84."
+  }
+ ]
+}

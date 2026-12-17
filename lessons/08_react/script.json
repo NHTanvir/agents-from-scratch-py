@@ -1,0 +1,17 @@
+{
+ "task": "Compute 6*7 then add 8.",
+ "turns": [
+  {
+   "expect": "Compute 6*7",
+   "content": "Thought: I need 6*7\nAction: calculator\nAction Input: {\"expression\": \"6*7\"}"
+  },
+  {
+   "expect": "Observation: 42",
+   "content": "Thought: now add 8\nAction: calculator\nAction Input: {\"expression\": \"42+8\"}"
+  },
+  {
+   "expect": "Observation: 50",
+   "content": "Thought: I now know the answer\nFinal Answer: 50"
+  }
+ ]
+}
