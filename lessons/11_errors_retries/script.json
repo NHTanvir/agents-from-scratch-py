@@ -1,0 +1,20 @@
+{
+ "task": "Tell me a fact about owls.",
+ "turns": [
+  {
+   "expect": "owls",
+   "tool_calls": [
+    {
+     "name": "lookup",
+     "arguments": {
+      "topic": "owls"
+     }
+    }
+   ]
+  },
+  {
+   "expect": "placeholder fact",
+   "content": "Owls can turn their heads far around."
+  }
+ ]
+}

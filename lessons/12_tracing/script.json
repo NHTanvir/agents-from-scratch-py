@@ -1,0 +1,20 @@
+{
+ "task": "What is 15% of 240?",
+ "turns": [
+  {
+   "expect": "15%",
+   "tool_calls": [
+    {
+     "name": "calculator",
+     "arguments": {
+      "expression": "240*0.15"
+     }
+    }
+   ]
+  },
+  {
+   "expect": "36",
+   "content": "15% of 240 is 36."
+  }
+ ]
+}
