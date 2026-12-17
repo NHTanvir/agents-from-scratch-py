@@ -1,0 +1,5 @@
+{"task": "Tell me about Paris.", "turns": [
+  {"expect": "Tell me about Paris.", "content": "Sure! Paris is in France."},
+  {"expect": "not valid JSON", "content": "{\"city\": \"Paris\", \"country\": \"France\"}"},
+  {"expect": "missing key", "content": "{\"city\": \"Paris\", \"country\": \"France\", \"population\": 2100000}"}
+]}
