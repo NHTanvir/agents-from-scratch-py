@@ -1,0 +1,21 @@
+{
+ "task": "Learn the basics of chess.",
+ "turns": [
+  {
+   "expect": "Learn the basics",
+   "content": "{\"steps\": [\"Learn how the pieces move\", \"Learn the basic rules\"]}"
+  },
+  {
+   "expect": "Do step 1",
+   "content": "Pawns forward, knights in L-shapes."
+  },
+  {
+   "expect": "Do step 2",
+   "content": "Check, checkmate, castling."
+  },
+  {
+   "expect": "Results",
+   "content": "Learn piece movement, then the rules of check and checkmate."
+  }
+ ]
+}

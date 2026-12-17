@@ -1,0 +1,20 @@
+{
+ "task": "Remember that my favourite drink is green tea.",
+ "turns": [
+  {
+   "expect": "green tea",
+   "tool_calls": [
+    {
+     "name": "remember",
+     "arguments": {
+      "fact": "favourite drink is green tea"
+     }
+    }
+   ]
+  },
+  {
+   "expect": "saved",
+   "content": "Noted: green tea."
+  }
+ ]
+}
