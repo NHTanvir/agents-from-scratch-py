@@ -1,0 +1,47 @@
+[build-system]
+requires = ["hatchling==1.33.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "agents-from-scratch-py"
+version = "0.1.0"
+description = "Build an AI agent from scratch in Python: 12 tested lessons, stdlib only, any OpenAI-compatible server."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.11"
+dependencies = []
+authors = [{ name = "NHTanvir" }]
+keywords = ["ai-agents", "tutorial", "react-agent", "tool-calling", "llm", "ollama", "from-scratch"]
+classifiers = ["Programming Language :: Python :: 3", "Operating System :: OS Independent", "Typing :: Typed"]
+
+[project.scripts]
+agents-from-scratch = "agents_from_scratch_py.runner:main"
+afs = "agents_from_scratch_py.runner:main"
+
+[dependency-groups]
+dev = ["pytest==9.2.0", "ruff==0.17.7", "mypy==2.4.1"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/agents_from_scratch_py"]
+
+[tool.hatch.build.targets.wheel.force-include]
+"lessons" = "agents_from_scratch_py/lessons"
+
+[tool.pytest.ini_options]
+testpaths = ["tests", "lessons"]
+addopts = "--import-mode=importlib"
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+
+[tool.ruff.lint]
+preview = true
+explicit-preview-rules = true
+select = ["E", "F", "I", "UP", "B", "PLW1514"]
+ignore = ["E501"]
+
+[tool.mypy]
+strict = true
+files = ["src"]
